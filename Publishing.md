@@ -6,7 +6,7 @@ So you have a bunch of posts - but Leven's job is to turn them into a website.
 leven build
 ```
 
-This builds your server into the `out` directory. You can test your website by [running a static server](https://gist.github.com/willurd/5720255) in there.
+This builds your website into the `out` directory. You can test it by [running a static server](https://gist.github.com/willurd/5720255) in there, but that's entirely optional.
 
 ## 2. Deploy to Something
 
