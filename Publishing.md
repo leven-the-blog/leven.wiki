@@ -1,4 +1,4 @@
-Okay, so you have a bunch of Markdown posts - but you want to turn them into a website.
+So you have a bunch of posts - but Leven's job is to turn them into a website.
 
 ## 1. Build the Website
 
