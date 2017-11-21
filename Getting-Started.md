@@ -20,7 +20,10 @@ leven new my-amazing-blog
 leven theme quadrupleslap/twelve
 ```
 
-TODO: THEMES
+Here's a few:
+- [quadrupleslap/twelve](https://github.com/quadrupleslap/twelve)
+- [sidney-pham/amazing-theme](https://github.com/sidney-pham/amazing-theme)
+- Open an issue if you want your theme here!
 
 ## 4. Configuration
 
