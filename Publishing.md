@@ -10,7 +10,7 @@ This builds your website into the `out` directory. You can test it by [running a
 
 ## 2. Deploy to Something
 
-There are a lot of options for deploying your server onto the Internet - these are just a few.
+These are a few of the options for deploying your server onto the Internet.
 
 ### 2.1. Deploy to GitHub Pages
 
