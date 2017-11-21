@@ -1,4 +1,4 @@
-Leven is a no-nonsense blogging platform and this is how to get started quickly.
+Leven is a no-nonsense blog tool and this is how to get started quickly.
 
 ## 1. Install Leven
 
