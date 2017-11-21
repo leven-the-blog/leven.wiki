@@ -4,6 +4,4 @@
 4. If your post uses images or other media, save them in `content`, too.
 5. That's it!
 
-Now you're ready to publish your blog.
-
-TODO: Link to next section.
+Once you're done you'll want to [publish your blog](https://github.com/quadrupleslap/leven/wiki/Publishing).
