@@ -31,6 +31,4 @@ Edit `Leven.toml`, changing the settings as needed. If your theme has its own se
 
 ## 5. Profit!
 
-Now you're ready to write your posts!
-
-TODO: Link to next section.
+Now you're ready to [write your posts](https://github.com/quadrupleslap/leven/wiki/Writing)!
