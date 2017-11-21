@@ -1,0 +1,9 @@
+1. Write your post in [Markdown](http://commonmark.org/help/).
+2. Pick a title.
+3. Save it in the `content` folder as `Title.md`.
+4. If your post uses images or other media, save them in `content`, too.
+5. That's it!
+
+Now you're ready to publish your blog.
+
+TODO: Link to next section.
