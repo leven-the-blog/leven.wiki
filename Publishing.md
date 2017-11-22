@@ -12,14 +12,30 @@ This builds your website into the `out` directory. You can test it by [running a
 
 These are a few of the options for deploying your server onto the Internet.
 
-### 2.1. Deploy to [Netlify](https://app.netlify.com)
+### 2.1. Deploy to [Netlify](https://netlify.com)
 
-This is the simplest place to upload your site. Just drag-and-drop the `out` folder onto the app wherever it asks you to, and you're done!
+This is the simplest place to upload your site. Just drag-and-drop the `out` folder onto the Netlify app wherever it asks you to (on the homepage for the first deploy, and in the deploy tab for subsequent deploys), and you're done!
 
-### 2.2. Deploy to GitHub Pages
+### 2.2. Deploy via Git
 
-TODO
+This process can be used for [Netlify](https://netlify.com), for [GitHub Pages](https://pages.github.com) and probably for many other services, too, but it's more involved.
 
-### 2.3. Deploy to Neocities
+First you'll need to initialize a git repo in your blog directory (**not** in the `out` directory).
 
-TODO
+```sh
+git init
+git remote add origin { your-git-repo }
+```
+
+Then, whenever you want to publish the blog, push the subtree.
+
+```sh
+leven build
+git add out
+git commit -m 'Blog updated.'
+git subtree push --prefix out origin { your-branch }
+```
+
+In the case of GitHub Pages, your branch will be either `master` or `gh-pages`.
+
+And with that, your blog should be online!
