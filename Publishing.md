@@ -27,7 +27,7 @@ git init
 git remote add origin { your-git-repo }
 ```
 
-Then, whenever you want to publish the blog, push the subtree.
+Then, whenever you want to publish the blog, push the `out` subtree.
 
 ```sh
 leven build
