@@ -12,11 +12,11 @@ This builds your website into the `out` directory. You can test it by [running a
 
 These are a few of the options for deploying your server onto the Internet.
 
-### 2.1. Deploy to GitHub Pages
+### 2.1. Deploy to [Netlify](https://app.netlify.com)
 
-TODO
+This is the simplest place to upload your site. Just drag-and-drop the `out` folder onto the app wherever it asks you to, and you're done!
 
-### 2.2. Deploy to Netlify
+### 2.2. Deploy to GitHub Pages
 
 TODO
 
