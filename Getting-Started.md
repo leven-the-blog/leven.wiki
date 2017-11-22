@@ -1,5 +1,3 @@
-Leven is a no-nonsense blog tool and this is how to get started quickly.
-
 ## 1. Install Leven
 
 [Download Leven](https://github.com/quadrupleslap/leven/releases) and put it in your PATH. Alternatively, if you have Rust installed...
