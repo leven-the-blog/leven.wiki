@@ -33,9 +33,7 @@ Then, whenever you want to publish the blog, push the `out` subtree.
 leven build
 git add out
 git commit -m 'Blog updated.'
-git subtree push --prefix out origin { your-branch }
+git subtree push --prefix out origin master
 ```
-
-In the case of GitHub Pages, your branch will be either `master` or `gh-pages`.
 
 And with that, your blog should be online!
